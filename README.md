@@ -59,8 +59,8 @@ Smart TV / Phone / PC via Local IP                                        Secure
 
 * **GitHub:** [https://github.com](https://github.com/Awlad143)
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-* **YouTube:** [https://youtube.com](https://youtube.com)
-* **Facebook:** [https://facebook.com](https://facebook.com)
+* **YouTube:** [https://youtube.com](https://www.youtube.com/@CyberSecWithAwlad)
+* **Facebook:** [https://facebook.com](https://www.facebook.com/profile.php?id=61597004426662)
 
 ---
 
