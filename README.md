@@ -58,7 +58,7 @@ Smart TV / Phone / PC via Local IP                                        Secure
 **Md Awlad Hossain** — *Web Penetration Tester & Aspiring Red Teamer*
 
 * **GitHub:** [https://github.com](https://github.com/Awlad143)
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/md-awlad-hossain-0b8180406/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BBpvnJZGRSnWowO0CgzTULA%3D%3D)
 * **YouTube:** [https://youtube.com](https://www.youtube.com/@CyberSecWithAwlad)
 * **Facebook:** [https://facebook.com](https://www.facebook.com/profile.php?id=61597004426662)
 
